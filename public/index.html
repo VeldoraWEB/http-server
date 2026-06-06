@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Загрузщик</title>
+  <link rel="stylesheet" href="/style.css" >
+</head>
+<body>
+  <h1>📡 Загрузщик контента</h1>
+
+  <div class="section">
+    <h2>1. Введите ключевое слово!</h2>
+    <input type="text" id="keywordInput" placeholder="Например: example, youtube, orwell "/>
+    <button id="searchBtn">🔍 Найти URL</button>
+    <div id="urlsContainer" class="urls-list"></div>
+  </div>
+
+  <div class="section">
+    <h2>2. Выберите URL и скачайте</h2>
+    <button id="downloadBtn" disabled>⬇️ Скачать выбранный URL</button>
+    <div id="progressContainer" style="display: none;">
+      <progress id="progressBar" value="0" max="100"></progress>
+      <p id="progressText"></p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3. Сохранённый контент (оффлайн)</h2>
+    <div id="savedList"></div>
+    <div id="savedContentDisplay"></div>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
